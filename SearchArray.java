@@ -1,0 +1,22 @@
+
+public class SearchArray{
+    public static void main(String[] args) {
+        int arr[]= {1,2,3,4,5};
+        int key = 3;
+        int index = -1;
+        // boolean found = false;
+        for(int i= 0; i<arr.length; i++){
+        if (arr[i] == key){
+                index = i;
+                break;
+            }
+        }
+        if(index != -1)
+        System.out.println("key "+ key+ " " +"found at index " +index);
+        else 
+        System.out.println("key "+key+ " " +"not found at index " +index);        
+    }
+}
+
+
+

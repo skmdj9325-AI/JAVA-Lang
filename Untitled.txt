@@ -1,0 +1,373 @@
+
+//java code for 10 to 100 odd numbers and should be greater =to 50 
+class Main {
+    public static void main(String[] args) {
+        int sum=0;
+        for(int i=10; i<=100; i++){
+            if(i%2!=0){
+                if(i>=50){
+                    sum+=i;
+                }
+            }
+         
+        } System.out.println(sum);
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+       
+        for(int i=10; i<=100; i+=2){
+                if(i>=50){
+                   System.out.println(i);
+                }
+        } 
+    }
+}
+
+// odd number
+class Main {
+    public static void main(String[] args) {
+        for(int i=1; i<=10; i++){
+            if(i%2!=0){
+                System.out.println(i);
+            }
+         
+        } 
+    }
+}
+// even number
+class Main {
+    public static void main(String[] args) {
+        for(int i=1; i<=10; i++){
+            if(i%2==0){
+                System.out.println(i);
+            }
+         
+        } 
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        for(int i=1; i<=100; i++){
+            if(i%2==0){
+                if(i>50){
+                System.out.println(i);
+                }
+            }
+         
+        } 
+    }
+}
+// import java.util.Scanner;
+// public class swap{
+//     public static void main(String[] args) {
+
+//         Scanner sc = new Scanner(System.in);
+//         int a,b,temp;
+      
+//         System.out.println("Enter the 1st number:");
+//         int a= scanner.nextInt();
+//         System.out.println("Enter the 2nd number:");
+//         int b= Scanner.nextInt();
+       
+//         temp = a;
+//         a = b;
+//         b = temp;
+
+//         System.out.println("after swapping a= +a+ );
+
+//     }
+// }
+
+
+// import java.util.Scanner;
+// public class ASCIIval{
+//     public static void main(String[] args) {
+//         char a;
+//         Scanner sc = new Scanner(System.in);
+//         System.out.println("Enter a character: ");
+//         a = sc.next().charAt(0);
+//         int ch = (int) a;
+//         System.out.println("Ascii value of "+a+" is :"+ch);
+//     }
+// }
+
+
+// area of rectangle
+
+import java.util.Scanner;
+// public class areaofrect{
+//     public static void main(String[] args) {
+//         double length;
+//         double width;
+//         Scanner sc = new Scanner (System.in);
+//         System.out.println("Enter length: ");
+//         length = sc.nextDouble();
+//         System.out.println("Enter width: ");
+//         width = sc.nextDouble();
+//         double area = length*width;
+//         System.out.println("Area:"+area);
+//         sc.close();
+        
+//     }
+// }
+
+// // max of two numbers 
+
+// public class max2numbers{
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int num1,num2;
+//         System.out.println("Enter number 1: ");
+//         num1 = sc.nextInt();
+//         System.out.println("Enter number 2: ");
+//         num2 = sc.nextInt();
+//         if(num1>num2){
+//             System.out.println("Number 1 is greater");
+//         }else {
+//             System.out.println("Number 2 is greater");
+//         }
+//     }
+// }
+
+
+// max of three numbers 
+
+// public class max3numbers{
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int num1,num2,num3;
+//         System.out.println("Enter number 1: ");
+//         num1 = sc.nextInt();
+//         System.out.println("Enter number 2: ");
+//         num2 = sc.nextInt();
+//         System.out.println("Enter number 3: ");
+//         num3 = sc.nextInt();
+//         if(num1>num2 && num1>num3){
+//             System.out.println("Number 1 is greater");
+//         }
+//         else if(num2>num3 && num2>num1){
+//             System.out.println("number 2 is greater");
+//         }
+//         else{
+//             System.out.println("Number 3 is greater");
+//         }
+//         sc.close();
+//         }
+//         }
+
+// simple interest
+
+// public class SI{
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in); 
+//         float p,r,t;
+//         System.out.println("Enter P/ R/ T: ");
+//         p = sc.nextFloat();
+//         r = sc.nextFloat();
+//         t = sc.nextFloat();
+//         float si = (p*r*t)/100;
+//         System.out.println("Simple Interest:" +si);
+//         sc.close();
+
+//     }
+// }
+
+// check if a number is divisible by 3 & 7
+//  public class divby3and7{
+//     public static void main(String[] args) {
+//     int num;
+//     Scanner sc = new Scanner(System.in);
+//     System.out.println("Enter a number: ");
+//     num = sc.nextInt();
+//     if(num % 3 == 0 || num % 7 == 0){
+//         System.out.println("Number is divisible by 3 and 7");
+//         }
+//     else if(num % 3 == 0 || num % 7 != 0){
+//         System.out.println("Number is divisible by 3 and not by 7");
+//         }
+//     else if(num % 3 != 0 || num % 7 == 0){
+//         System.out.println("Number is divisible by 7 and not by 3");
+//         }
+//     else {
+//     System.out.println("Number is not divisible by 3 and 7");
+// }   
+// }
+// }
+ 
+//  Print Day of week (1-7)
+
+// public class DayofWeek{
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//    system.out.println("enter a number from 1 to 7:")
+//         int day = sc.nextInt();
+//         switch (day) {
+//             case 1:
+//                 System.out.println("Sunday");
+//             break;
+//             case 2:
+//                 System.out.println("Monday");
+//             break;
+//             case 3: 
+//             System.out.println("Tuesday");
+//             break;
+//             case 4: 
+//             System.out.println("wednesdsay");
+//             break;
+//             case 5: 
+//             System.out.println("thursday");
+//             break;
+//             case 6: 
+//             System.out.println("friday");
+//             break;
+//             case 7: 
+//             System.out.println("saturday");
+//             break;
+//             default:
+//                 throw new AssertionError();
+//         }
+
+//     }
+// }
+
+//Simple Calculator
+
+public class SimpleCalculator{
+    public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("enter two numbers:");
+    int a = sc.nextInt();
+    int b = sc.nextInt();
+    char operator = sc.next().charAt(0);
+     switch (operator) {
+            case 1:
+                System.out.println(a+b);
+            break;
+            case 2:
+                System.out.println(a-b);
+            break;
+            case 3: 
+            System.out.println(a*b);
+            break;
+            case 4: 
+            System.out.println(a/b);
+            break;
+
+}
+    }
+}
+
+// find first"/" and last"%" number
+public class modanddiv{
+     public static void main(String[] args);{
+     System.out.println(246%10);// shows last digit
+     System.out.println(246/10);// shows first two digit
+
+}
+}
+
+// class decendingtri {
+//     public static void main(String[] args) {
+        
+//         for(int i=10; i>=1; i--){
+//             for(int j=10; j>=i; j--){
+//             System.out.print(i+" ");
+//             }System.out.println("");
+//         }
+//     }
+// }
+
+// class addxinloop {
+//     public static void main(String[] args) {
+//         int x = 10;
+//         for(int i=0; i<=10; i++){
+            
+//              System.out.println(x+=i);
+//         }
+//     }
+// }
+
+// class sumofloop {
+//     public static void main(String[] args) {
+//         int sum=0;
+//         for(int i=0; i<=10; i++){
+//          sum+=i;
+//         } System.out.println(sum);
+//     }
+// }
+
+ 
+//  class Main {
+//     public static void main(String[] args) {
+//         int fac=1;
+//         for(int i=1; i<=5; i++){
+//          fac*=i;
+//         } System.out.println(fac);
+//     }
+// }
+// run time Error
+//  public class DivisionError {
+//       public static void main(String[] args) {
+//           int a = 10;
+//           int b = 1;
+//           int result = a / b; // This will cause an ArithmeticException
+//           System.out.println("Result: " + result);
+//       }
+//   }
+// compile time error(try to call function out side the for loop)
+// class Main {
+//     public static void main(String[] args) {
+//         int fac=1;
+//         for(int i=1; i<=5; i++){
+//          fac*=i;
+//         } System.out.println(i);
+//     }
+// }
+
+// profit and loss
+class Main {
+    public static void main(String[] args) {
+        int mc=200, sp=150;
+        if(mc<sp){
+            System.out.println("profit of: "+(sp-mc));
+        }
+        else if(sp<mc){
+            System.out.println("loss of: "+(mc-sp));
+        }
+        else{
+            System.out.println("no profit no loss: "+(sp=mc));
+        }
+            
+        }
+        
+    }
+
+// profit and loss
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int mc,sp;
+         System.out.print("Enter manufacturing cost:");
+         mc= sc.nextInt();
+         System.out.print("Enter selling cost:");
+         sp= sc.nextInt();
+       
+        if(mc<sp){
+            System.out.println("Profit of: "+(sp-mc));
+        }
+        else if(sp<mc){
+            System.out.println("Loss of: "+(mc-sp));
+        }
+        else{
+            System.out.println("No Profit No Loss: "+(mc=sp));
+        }
+            
+        }
+        
+    }
+
+    
